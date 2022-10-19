@@ -1,20 +1,12 @@
 # # ## # # Wiki SQL
 
-Syntax: CREATE DATABASE
+Syntax: CREATE DATABASE `databasename;`
 
-`databasename;`
+Exemplo: CREATE DATABASE `testDB;`
 
-Exemplo: CREATE DATABASE
+Syntax: DROP DATABASE `databasename;`
 
-`testDB;`
-
-Syntax: DROP DATABASE
-
-`databasename;`
-
-Exemplo: DROP DATABASE
-
-`testDB;`
+Exemplo: DROP DATABASE `testDB;`
 
 Syntax: CREATE TABLE
 
@@ -35,47 +27,25 @@ Exemplo: CREATE TABLE
     `City varchar(255)`
 `);`
 
-Syntax: DROP TABLE
+Syntax: DROP TABLE `table_name;`
 
-`table_name;`
+Exemplo: DROP TABLE `Shippers;`
 
-Exemplo: DROP TABLE
+Syntax: INSERT INTO `table_name (column1, column2, column3, ...)`
 
-`Shippers;`
+Syntax: VALUES `(value1, value2, value3, ...)`
 
-Syntax: INSERT INTO
+Syntax: INSERT INTO `table_name`
 
-`table_name (column1, column2, column3, ...)`
+Syntax: VALUES `(value1, value2, value3, ...);`
 
-Syntax: VALUES
+Exemplo: INSERT INTO `Customers (CustomerName, ContactName, Address, City, PostalCode, Country)`
 
-`(value1, value2, value3, ...)`
+Exemplo: VALUES `('Cardinal', 'Tom B. Erichsen', 'Skagen 21', 'Stavanger', '4006', 'Norway');`
 
-Syntax: INSERT INTO
+Syntax: SELECT `column1, column2, ...`
 
-`table_name`
+Syntax: FROM `table_name;`
 
-Syntax: VALUES
-
-`(value1, value2, value3, ...);`
-
-Exemplo: INSERT INTO
-
-`Customers (CustomerName, ContactName, Address, City, PostalCode, Country)`
-
-Exemplo: VALUES
-
-`('Cardinal', 'Tom B. Erichsen', 'Skagen 21', 'Stavanger', '4006', 'Norway');`
-
-Syntax: SELECT
-
-`column1, column2, ...`
-
-Syntax: FROM
-
-`table_name;`
-
- Syntax: SELECT * FROM
-
-`table_name;`
+ Syntax: SELECT * FROM `table_name;`
 

@@ -43,3 +43,39 @@ Exemplo: DROP TABLE
 
 `Shippers;`
 
+Syntax: INSERT INTO
+
+`table_name (column1, column2, column3, ...)`
+
+Syntax: VALUES
+
+`(value1, value2, value3, ...)`
+
+Syntax: INSERT INTO
+
+`table_name`
+
+Syntax: VALUES
+
+`(value1, value2, value3, ...);`
+
+Exemplo: INSERT INTO
+
+`Customers (CustomerName, ContactName, Address, City, PostalCode, Country)`
+
+Exemplo: VALUES
+
+`('Cardinal', 'Tom B. Erichsen', 'Skagen 21', 'Stavanger', '4006', 'Norway');`
+
+Syntax: SELECT
+
+`column1, column2, ...`
+
+Syntax: FROM
+
+`table_name;`
+
+ Syntax: SELECT * FROM
+
+`table_name;`
+

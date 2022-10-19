@@ -49,3 +49,16 @@ Syntax: FROM `table_name;`
 
  Syntax: SELECT * FROM `table_name;`
 
+Exemplo: SELECT `CustomerName, City` FROM `Customers;`
+
+Exemplo: SELECT * FROM Customers;
+
+Syntax: SELECT column1, column2, ...
+
+Syntax: FROM table_name
+
+Syntax: ORDER BY column1, column2, ... ASC|DESC;
+
+Exemplo: SELECT * FROM Customers
+
+Exemplo: ORDER BY Country;
